@@ -223,3 +223,8 @@ $Host.UI.RawUI.FlushInputBuffer()
 
 ### 0.0.0 / 2019-09-15
 - experimental
+
+## See also
+
+[PowerShell Pro Obfuscator](https://www.pelock.com/products/powershell-pro-obfuscator) ([VS Code extension](https://github.com/PELock/PowerShell-Pro-Obfuscator-VSCode-Extension)) — EXE packers hide source; add virtualization for strings/logic.
+
